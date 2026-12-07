@@ -1,6 +1,6 @@
 {
-  "syncToken": "1796624825",
-  "createDate": "2026-12-07-06-27-05",
+  "syncToken": "1796680025",
+  "createDate": "2026-12-07-21-47-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -3517,6 +3517,12 @@
       "region": "eu-central-1",
       "service": "AMAZON",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ip_prefix": "51.0.248.0/31",
+      "region": "eusc-de-east-1",
+      "service": "AMAZON",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ip_prefix": "52.94.199.0/24",
@@ -11785,12 +11791,6 @@
       "region": "ap-southeast-1",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-1"
-    },
-    {
-      "ip_prefix": "51.0.248.0/24",
-      "region": "eusc-de-east-1",
-      "service": "AMAZON",
-      "network_border_group": "eusc-de-east-1"
     },
     {
       "ip_prefix": "52.93.90.165/32",
@@ -24669,6 +24669,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "ip_prefix": "64.190.112.0/24",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1"
+    },
+    {
       "ip_prefix": "136.18.56.0/21",
       "region": "eu-central-1",
       "service": "AMAZON",
@@ -34581,6 +34587,12 @@
       "network_border_group": "ca-central-1"
     },
     {
+      "ip_prefix": "16.174.214.0/23",
+      "region": "ca-west-1",
+      "service": "AMAZON",
+      "network_border_group": "ca-west-1"
+    },
+    {
       "ip_prefix": "16.174.54.0/23",
       "region": "ca-west-1",
       "service": "AMAZON",
@@ -36082,6 +36094,12 @@
     },
     {
       "ip_prefix": "32.201.88.0/23",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.202.236.0/23",
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
@@ -45339,12 +45357,6 @@
       "network_border_group": "ap-southeast-1"
     },
     {
-      "ip_prefix": "51.0.248.0/24",
-      "region": "eusc-de-east-1",
-      "service": "EC2",
-      "network_border_group": "eusc-de-east-1"
-    },
-    {
       "ip_prefix": "52.200.0.0/13",
       "region": "us-east-1",
       "service": "EC2",
@@ -49858,6 +49870,12 @@
     },
     {
       "ip_prefix": "54.160.0.0/13",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "64.190.112.0/24",
       "region": "us-east-1",
       "service": "EC2",
       "network_border_group": "us-east-1"
