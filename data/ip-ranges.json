@@ -1,6 +1,6 @@
 {
-  "syncToken": "1797377825",
-  "createDate": "2026-12-15-23-37-05",
+  "syncToken": "1797412025",
+  "createDate": "2026-12-16-09-07-05",
   "prefixes": [
     {
       "ip_prefix": "3.4.12.4/32",
@@ -2440,6 +2440,12 @@
     },
     {
       "ip_prefix": "3.4.13.32/28",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
+    },
+    {
+      "ip_prefix": "3.33.4.0/24",
       "region": "eu-west-1",
       "service": "AMAZON",
       "network_border_group": "eu-west-1"
@@ -20211,6 +20217,12 @@
       "network_border_group": "ap-southeast-2"
     },
     {
+      "ip_prefix": "35.34.107.0/24",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
+    },
+    {
       "ip_prefix": "52.93.99.0/24",
       "region": "ap-south-1",
       "service": "AMAZON",
@@ -20809,6 +20821,12 @@
       "region": "eu-central-1",
       "service": "AMAZON",
       "network_border_group": "eu-central-1"
+    },
+    {
+      "ip_prefix": "69.107.13.216/29",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
     },
     {
       "ip_prefix": "71.132.0.0/18",
@@ -22789,12 +22807,6 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
-    },
-    {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "AMAZON",
-      "network_border_group": "ap-southeast-3"
     },
     {
       "ip_prefix": "1.178.172.0/23",
@@ -29163,6 +29175,12 @@
       "network_border_group": "ap-southeast-2"
     },
     {
+      "ip_prefix": "69.107.13.208/29",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
+    },
+    {
       "ip_prefix": "95.40.0.0/15",
       "region": "ap-east-1",
       "service": "AMAZON",
@@ -30451,6 +30469,12 @@
       "region": "eu-west-2",
       "service": "AMAZON",
       "network_border_group": "eu-west-2"
+    },
+    {
+      "ip_prefix": "35.34.108.0/24",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
     },
     {
       "ip_prefix": "52.18.0.0/15",
@@ -34107,6 +34131,12 @@
       "network_border_group": "ap-south-1"
     },
     {
+      "ip_prefix": "16.113.212.0/23",
+      "region": "ap-south-2",
+      "service": "AMAZON",
+      "network_border_group": "ap-south-2"
+    },
+    {
       "ip_prefix": "16.113.58.0/23",
       "region": "ap-south-2",
       "service": "AMAZON",
@@ -36304,6 +36334,12 @@
     },
     {
       "ip_prefix": "32.202.236.0/23",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "32.203.32.0/23",
       "region": "us-east-1",
       "service": "AMAZON",
       "network_border_group": "us-east-1"
@@ -49419,12 +49455,6 @@
       "network_border_group": "eu-west-1"
     },
     {
-      "ip_prefix": "1.178.86.0/24",
-      "region": "ap-southeast-3",
-      "service": "EC2",
-      "network_border_group": "ap-southeast-3"
-    },
-    {
       "ip_prefix": "3.2.106.0/24",
       "region": "us-west-2",
       "service": "EC2",
@@ -54807,6 +54837,12 @@
       "network_border_group": "ap-southeast-1"
     },
     {
+      "ip_prefix": "35.34.107.0/24",
+      "region": "eu-west-1",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "eu-west-1"
+    },
+    {
       "ip_prefix": "93.77.128.0/19",
       "region": "GLOBAL",
       "service": "GLOBALACCELERATOR",
@@ -55069,6 +55105,12 @@
       "region": "us-east-1",
       "service": "GLOBALACCELERATOR",
       "network_border_group": "us-east-1"
+    },
+    {
+      "ip_prefix": "35.34.108.0/24",
+      "region": "eu-west-1",
+      "service": "GLOBALACCELERATOR",
+      "network_border_group": "eu-west-1"
     },
     {
       "ip_prefix": "3.33.128.0/17",
@@ -80481,6 +80523,12 @@
       "region": "ap-southeast-6",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-6"
+    },
+    {
+      "ipv6_prefix": "2600:1f01:4956::/47",
+      "region": "eu-west-1",
+      "service": "AMAZON",
+      "network_border_group": "eu-west-1"
     },
     {
       "ipv6_prefix": "2600:1fe2:6000::/40",
